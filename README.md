@@ -55,3 +55,7 @@ tells you to pass the address with `--mac` or `--gateway-mac`.
    is at this machine's MAC.
 3. On Ctrl+C, send the real MAC mappings back to both sides so their ARP
    tables recover.
+
+## License
+
+Released under the [MIT License](LICENSE).
