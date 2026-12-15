@@ -1,0 +1,6 @@
+# Local-only sensor variant, not published
+arp_spoof_sensor.py
+
+# Python
+__pycache__/
+*.pyc
